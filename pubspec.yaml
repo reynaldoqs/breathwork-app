@@ -1,0 +1,53 @@
+name: ai_breathing_app
+description: "A new Flutter project."
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^3.0.1
+  go_router: ^16.2.4
+  supabase_flutter: ^2.10.1
+  shared_preferences: ^2.5.3
+  story: ^1.1.0
+  get_it: ^8.2.0
+  injectable: ^2.5.2
+  riverpod_annotation: ^3.0.1
+  hugeicons: ^1.1.0
+  password_strength_checker: ^1.3.2
+  luthor: ^0.13.1
+  fpdart: ^1.1.1
+  light_dark_theme_toggle: ^1.1.2
+  google_fonts: ^6.2.1
+  flutter_native_splash: ^2.4.6
+  smooth_sheets: ^0.15.0
+  flutter_tts: ^4.2.3
+  vibration: ^3.1.4
+  dart_openai: ^5.1.0
+  flutter_dotenv: ^6.0.0
+  carousel_slider: ^5.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  custom_lint: ^0.8.0
+  riverpod_lint: ^3.0.1
+  build_runner: ^2.7.1
+  riverpod_generator: ^3.0.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/onboarding/
+    - assets/images/placeholders/
+    - .env
